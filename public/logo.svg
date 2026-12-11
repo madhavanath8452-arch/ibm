@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+  <rect width="64" height="64" rx="4" fill="#111318" />
+  <rect x="3" y="3" width="58" height="58" rx="3" stroke="#2D3342" stroke-width="2" />
+  <path
+    d="M32 13L17 19.5V31.5C17 40.8 23.4 49.4 32 52C40.6 49.4 47 40.8 47 31.5V19.5L32 13Z"
+    stroke="#F1F3F5"
+    stroke-width="2.75"
+    stroke-linejoin="miter"
+  />
+  <path d="M32 23V33.5M32 38.5V40.5" stroke="#4F83F1" stroke-width="3.25" stroke-linecap="square" />
+  <text
+    x="78"
+    y="39"
+    fill="#F1F3F5"
+    font-family="'IBM Plex Sans', system-ui, -apple-system, sans-serif"
+    font-size="21"
+    font-weight="600"
+    letter-spacing="-0.02em"
+  >
+    Vulnerability <tspan fill="#4F83F1">Scanner</tspan>
+  </text>
+</svg>

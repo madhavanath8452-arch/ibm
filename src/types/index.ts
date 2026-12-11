@@ -1,0 +1,22 @@
+export type {
+  CheckStatus,
+  ExposureCheckResult,
+  FindingCategory,
+  OverviewMetrics,
+  ReachabilityResult,
+  RedirectHop,
+  RiskAssessmentSummary,
+  ScanExecutionStatus,
+  ScannerPolicyInfo,
+  ScannerSettings,
+  ScanReport,
+  ScanSummary,
+  SecurityHeaderCheck,
+  ServerInfoResult,
+  ServerTechnologyEvidence,
+  SettingsPayload,
+  SeverityLevel,
+  TlsInspectionResult,
+  VulnerabilityFinding,
+} from '@shared/scanner';
+export type { AppErrorCode, AppErrorContext, SerializedAppError } from './error';
